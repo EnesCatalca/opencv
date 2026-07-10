@@ -1,0 +1,16 @@
+# Buyuk medya dosyalari (GitHub 100MB limiti / repo boyutu)
+kaynaklar.zip
+videos/line.mp4
+videos/car.mp4
+videos/hsv.mp4
+object_detection_14-18/test_videos/car.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor gecici dosyalari
+tempCodeRunnerFile.py
+
+# Script ciktilari
+webcam.avi
